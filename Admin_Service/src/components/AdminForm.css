@@ -1,0 +1,65 @@
+.form-container {
+  background: #ffffff;
+  padding: 30px 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  
+  /* This makes it the left column */
+  flex: 1; 
+  max-width: 500px; 
+  min-width: 320px; 
+  margin: 0; 
+  
+  /* Make sure it doesn't shrink */
+  align-self: flex-start;
+}
+
+.form-container h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #34495e;
+  font-weight: 600;
+}
+
+.form-container form {
+  display: grid;
+  grid-template-columns: 1fr; /* One column layout inside the form */
+  gap: 18px;
+}
+
+/* Removed the 2-column grid for the form fields 
+  to keep it simple. Add it back if you prefer.
+*/
+
+.form-container input {
+  padding: 12px 15px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-container input:focus {
+  outline: none;
+  border-color: #007bff; /* Highlight on focus */
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.1); /* Glow effect */
+}
+
+.form-container button {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: 10px; /* Add some space above the button */
+}
+
+.form-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,123,255,0.3);
+}
